@@ -13,7 +13,7 @@ Hi there 👋!
 - Building LLM-powered workflows and apps.
 - Writing `TypeScript`, `Node.js`, `Go`, `PHP`.
 - Contributing to Open Source.
-- Mostly active on **[LinkedIn](https://www.linkedin.com/in/ariful-alam)**.
+- Mostly active on **[LinkedIn](https://www.linkedin.com/in/arifulalamszn)**.
 
 #### What are my skill sets?
 
@@ -44,10 +44,10 @@ Hi there 👋!
 
 #### How to reach me?
 
-<a href="https://twitter.com/arif_szn">
+<a href="https://twitter.com/arifulalamszn">
   <img align="left" alt="Twitter" width="22px" src="./assets/twitter.svg" />
 </a>
-<a href="https://www.linkedin.com/in/ariful-alam">
+<a href="https://www.linkedin.com/in/arifulalamszn">
   <img align="left" alt="LinkedIn" width="22px" src="./assets/linkedin.svg" />
 </a>
 <a href="https://dev.to/arifszn">
