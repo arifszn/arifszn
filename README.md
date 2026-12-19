@@ -4,7 +4,7 @@ Hi there 👋!
 
 #### Who I am?
 
-- A Senior Software Engineer based in **[Dhaka](https://en.wikipedia.org/wiki/Dhaka), [Bangladesh](https://en.wikipedia.org/wiki/Bangladesh)** with 7+ years of experience.
+- A Senior Software Engineer based in **[Dhaka](https://en.wikipedia.org/wiki/Dhaka), [Bangladesh](https://en.wikipedia.org/wiki/Bangladesh)** with 8+ years of experience.
 - I build AI systems and the distributed backends they run on.
 - See my portfolio at **[arifszn.com](https://www.arifszn.com)**.
 
